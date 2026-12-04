@@ -1,229 +1,6 @@
 {
-  "updatedAt": "2026-12-03T00:40:33.332168+00:00",
+  "updatedAt": "2026-12-04T03:18:39.302851+00:00",
   "events": [
-    {
-      "id": "vilnius-events-a-midsummer-night-s-dream-opera",
-      "category": "event",
-      "title": "A Midsummer Night’s Dream | Opera",
-      "url": "https://www.vilnius-events.lt/en/event/a-midsummer-night-s-dream-opera/",
-      "link": "Official event details",
-      "area": "Lithuanian National Opera and Ballet Theatre",
-      "place": "Lithuanian National Opera and Ballet Theatre",
-      "oldTown": false,
-      "startsOn": "2026-12-03",
-      "endsOn": "2026-12-03",
-      "startTime": "18:30",
-      "cost": "Check listing",
-      "summary": "Concerts · Theatre",
-      "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
-      "weather": [],
-      "seasons": [
-        "winter"
-      ]
-    },
-    {
-      "id": "vilnius-events-mk-26-festival-closing-concert-roger-muraro-performs-messiaen-s-catalogue-of-birds",
-      "category": "event",
-      "title": "MKČ26 | Festival Closing Concert | Roger Muraro Performs Messiaen’s “Catalogue of Birds”",
-      "url": "https://www.vilnius-events.lt/en/event/mk-26-festival-closing-concert-roger-muraro-performs-messiaen-s-catalogue-of-birds/",
-      "link": "Official event details",
-      "area": "Lithuanian National Philharmonic",
-      "place": "Lithuanian National Philharmonic",
-      "oldTown": false,
-      "startsOn": "2026-12-03",
-      "endsOn": "2026-12-03",
-      "startTime": "18:00",
-      "cost": "31,7 €",
-      "summary": "Festivals · Concerts",
-      "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
-      "weather": [],
-      "seasons": [
-        "winter"
-      ]
-    },
-    {
-      "id": "vilnius-events-lt-matas-ligeika-akustinis-koncertas-meno-kavin-je",
-      "category": "event",
-      "title": "Matas Ligeika. Acoustic Concert at the Arts Café",
-      "url": "https://www.vilnius-events.lt/en/event/lt-matas-ligeika-akustinis-koncertas-meno-kavin-je/",
-      "link": "Official event details",
-      "area": "Scenos skonis | cafe",
-      "place": "Scenos skonis | cafe",
-      "oldTown": false,
-      "startsOn": "2026-12-03",
-      "endsOn": "2026-12-03",
-      "startTime": "19:00",
-      "cost": "10 €",
-      "summary": "Night Activities · Concerts",
-      "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
-      "weather": [],
-      "seasons": [
-        "winter"
-      ]
-    },
-    {
-      "id": "vilnius-events-pavel-arakelian-trio",
-      "category": "event",
-      "title": "Pavel Arakelian trio",
-      "url": "https://www.vilnius-events.lt/en/event/pavel-arakelian-trio/",
-      "link": "Official event details",
-      "area": "Jazz Cellar 11",
-      "place": "Jazz Cellar 11",
-      "oldTown": false,
-      "startsOn": "2026-12-03",
-      "endsOn": "2026-12-03",
-      "startTime": "20:00",
-      "cost": "25 €",
-      "summary": "Night Activities · Concerts",
-      "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
-      "weather": [],
-      "seasons": [
-        "winter"
-      ]
-    },
-    {
-      "id": "vilnius-events-screenings-of-film-classics-in-the-cinematheque-hall",
-      "category": "event",
-      "title": "Screenings of Film Classics in the Cinematheque Hall",
-      "url": "https://www.vilnius-events.lt/en/event/screenings-of-film-classics-in-the-cinematheque-hall/",
-      "link": "Official event details",
-      "area": "Cinematheque hall",
-      "place": "Cinematheque hall",
-      "oldTown": false,
-      "startsOn": "2026-12-03",
-      "endsOn": "2026-12-03",
-      "startTime": "19:00",
-      "cost": "Free",
-      "summary": "Night Activities · Free Admission",
-      "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
-      "weather": [],
-      "seasons": [
-        "winter"
-      ]
-    },
-    {
-      "id": "vilnius-events-lt-festivalis-tindirindis-2026-programa-05tk-iema-dukterys-ir-flamingas",
-      "category": "event",
-      "title": "TINDIRINDIS 2026 INTERNATIONAL ANIMATION FILM FESTIVAL | COMPETITION PROGRAMME 05TK – “WINTER, DAUGHTERS AND A FLAMINGO”",
-      "url": "https://www.vilnius-events.lt/en/event/lt-festivalis-tindirindis-2026-programa-05tk-iema-dukterys-ir-flamingas/",
-      "link": "Official event details",
-      "area": "Lithuanian Filmmakers Union",
-      "place": "Lithuanian Filmmakers Union",
-      "oldTown": false,
-      "startsOn": "2026-12-03",
-      "endsOn": "2026-12-03",
-      "startTime": "18:00",
-      "cost": "Free",
-      "summary": "Festivals · Free Admission",
-      "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
-      "weather": [],
-      "seasons": [
-        "winter"
-      ]
-    },
-    {
-      "id": "vilnius-events-vox-organi-cathedralis-advent-christmas-music-2026-evelina-grinevi-trenkamp",
-      "category": "event",
-      "title": "Vox Organi Cathedralis. Advent & Christmas music 2026. EVELINA GRINEVIČ-TRENKAMP",
-      "url": "https://www.vilnius-events.lt/en/event/vox-organi-cathedralis-advent-christmas-music-2026-evelina-grinevi-trenkamp/",
-      "link": "Official event details",
-      "area": "Cathedral",
-      "place": "Cathedral",
-      "oldTown": false,
-      "startsOn": "2026-12-03",
-      "endsOn": "2026-12-03",
-      "startTime": "12:00",
-      "cost": "Free",
-      "summary": "Festivals · Christmas in Vilnius",
-      "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
-      "weather": [],
-      "seasons": [
-        "winter"
-      ]
-    },
-    {
-      "id": "vilnius-events-yerma",
-      "category": "event",
-      "title": "Yerma",
-      "url": "https://www.vilnius-events.lt/en/event/yerma/",
-      "link": "Official event details",
-      "area": "the Old theater of Vilnius",
-      "place": "the Old theater of Vilnius",
-      "oldTown": false,
-      "startsOn": "2026-12-03",
-      "endsOn": "2026-12-03",
-      "startTime": "18:30",
-      "cost": "26,10 €",
-      "summary": "Theatre",
-      "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
-      "weather": [],
-      "seasons": [
-        "winter"
-      ]
-    },
-    {
-      "id": "vilnius-events-lt-shishi-x-bromas",
-      "category": "event",
-      "title": "shishi x Bromas",
-      "url": "https://www.vilnius-events.lt/en/event/lt-shishi-x-bromas/",
-      "link": "Official event details",
-      "area": "Kostmosas",
-      "place": "Kostmosas",
-      "oldTown": false,
-      "startsOn": "2026-12-03",
-      "endsOn": "2026-12-03",
-      "startTime": "19:00",
-      "cost": "15 €",
-      "summary": "Night Activities · Concerts",
-      "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
-      "weather": [],
-      "seasons": [
-        "winter"
-      ]
-    },
-    {
-      "id": "vilnius-events-christmas-in-vilnius-2",
-      "category": "event",
-      "title": "Christmas in Vilnius 2026",
-      "url": "https://www.vilnius-events.lt/en/event/christmas-in-vilnius-2/",
-      "link": "Official event details",
-      "area": "Various venues",
-      "place": null,
-      "oldTown": false,
-      "startsOn": "2026-11-28",
-      "endsOn": "2027-01-06",
-      "startTime": null,
-      "cost": "Free",
-      "summary": "Festivals · Christmas in Vilnius",
-      "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
-      "weather": [],
-      "seasons": [
-        "winter"
-      ]
-    },
-    {
-      "id": "vilnius-events-audiovisual-story-let-vilnius-recharge-you-at-the-vilnius-tourist-information-centre",
-      "category": "event",
-      "title": "Audiovisual Story “Let Vilnius Recharge You” at the Vilnius Tourist Information Centre",
-      "url": "https://www.vilnius-events.lt/en/event/audiovisual-story-let-vilnius-recharge-you-at-the-vilnius-tourist-information-centre/",
-      "link": "Official event details",
-      "area": "Vilnius Tourist Information Centre",
-      "place": "Vilnius Tourist Information Centre",
-      "oldTown": false,
-      "startsOn": "2026-09-27",
-      "endsOn": "2027-12-31",
-      "startTime": null,
-      "cost": "Free",
-      "summary": "Free Admission · For Families",
-      "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
-      "weather": [],
-      "seasons": [
-        "autumn",
-        "spring",
-        "summer",
-        "winter"
-      ]
-    },
     {
       "id": "vilnius-events-lt-chris-norman-band",
       "category": "event",
@@ -445,6 +222,49 @@
       ]
     },
     {
+      "id": "vilnius-events-christmas-in-vilnius-2",
+      "category": "event",
+      "title": "Christmas in Vilnius 2026",
+      "url": "https://www.vilnius-events.lt/en/event/christmas-in-vilnius-2/",
+      "link": "Official event details",
+      "area": "Various venues",
+      "place": null,
+      "oldTown": false,
+      "startsOn": "2026-11-28",
+      "endsOn": "2027-01-06",
+      "startTime": null,
+      "cost": "Free",
+      "summary": "Festivals · Christmas in Vilnius",
+      "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
+      "weather": [],
+      "seasons": [
+        "winter"
+      ]
+    },
+    {
+      "id": "vilnius-events-audiovisual-story-let-vilnius-recharge-you-at-the-vilnius-tourist-information-centre",
+      "category": "event",
+      "title": "Audiovisual Story “Let Vilnius Recharge You” at the Vilnius Tourist Information Centre",
+      "url": "https://www.vilnius-events.lt/en/event/audiovisual-story-let-vilnius-recharge-you-at-the-vilnius-tourist-information-centre/",
+      "link": "Official event details",
+      "area": "Vilnius Tourist Information Centre",
+      "place": "Vilnius Tourist Information Centre",
+      "oldTown": false,
+      "startsOn": "2026-09-27",
+      "endsOn": "2027-12-31",
+      "startTime": null,
+      "cost": "Free",
+      "summary": "Free Admission · For Families",
+      "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
+      "weather": [],
+      "seasons": [
+        "autumn",
+        "spring",
+        "summer",
+        "winter"
+      ]
+    },
+    {
       "id": "vilnius-events-adel-belickait-quartet-timeless-soul-amp-jazz",
       "category": "event",
       "title": "Adelė Belickaitė Quartet – Timeless Soul & Jazz",
@@ -516,8 +336,8 @@
       "startsOn": "2026-12-05",
       "endsOn": "2026-12-05",
       "startTime": "19:00",
-      "cost": "Free",
-      "summary": "Concerts · Free Admission",
+      "cost": "29 €",
+      "summary": "Christmas in Vilnius · Concerts",
       "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
       "weather": [],
       "seasons": [
@@ -825,6 +645,246 @@
       ]
     },
     {
+      "id": "vilnius-events-lt-k-rybin-s-dirbtuv-s-kal-dos-ma-os-detal-s-dideli-sveikinimai",
+      "category": "event",
+      "title": "CREATIVE WORKSHOP | Christmas: Small Details, Big Greetings!",
+      "url": "https://www.vilnius-events.lt/en/event/lt-k-rybin-s-dirbtuv-s-kal-dos-ma-os-detal-s-dideli-sveikinimai/",
+      "link": "Official event details",
+      "area": "Centre for Civil Education",
+      "place": "Centre for Civil Education",
+      "oldTown": false,
+      "startsOn": "2026-12-06",
+      "endsOn": "2026-12-06",
+      "startTime": "13:00",
+      "cost": "Free",
+      "summary": "Christmas in Vilnius · Free Admission",
+      "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
+      "weather": [],
+      "seasons": [
+        "winter"
+      ]
+    },
+    {
+      "id": "vilnius-events-christmas-embroidery-workshop-at-the-10motifs-showroom",
+      "category": "event",
+      "title": "Christmas Embroidery Workshop at the 10motifs Showroom",
+      "url": "https://www.vilnius-events.lt/en/event/christmas-embroidery-workshop-at-the-10motifs-showroom/",
+      "link": "Official event details",
+      "area": "The Old Town",
+      "place": "The Old Town",
+      "oldTown": false,
+      "startsOn": "2026-12-06",
+      "endsOn": "2026-12-06",
+      "startTime": "12:00",
+      "cost": "45 €",
+      "summary": "Educations · Christmas in Vilnius",
+      "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
+      "weather": [],
+      "seasons": [
+        "winter"
+      ]
+    },
+    {
+      "id": "vilnius-events-dance-revolution-2026-international-winter-dance-festival",
+      "category": "event",
+      "title": "DANCE REVOLUTION 2026 – INTERNATIONAL WINTER DANCE FESTIVAL",
+      "url": "https://www.vilnius-events.lt/en/event/dance-revolution-2026-international-winter-dance-festival/",
+      "link": "Official event details",
+      "area": "Concert Hall “Compensa”",
+      "place": "Concert Hall “Compensa”",
+      "oldTown": false,
+      "startsOn": "2026-12-06",
+      "endsOn": "2026-12-06",
+      "startTime": "09:00",
+      "cost": "Check listing",
+      "summary": "Festivals · For Families",
+      "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
+      "weather": [],
+      "seasons": [
+        "winter"
+      ]
+    },
+    {
+      "id": "vilnius-events-lt-auksaplauk-ir-me-kutis",
+      "category": "event",
+      "title": "GOLDILOCKS AND THE LITTLE BEAR | A MUSICAL THEATRE PERFORMANCE FOR THE WHOLE FAMILY",
+      "url": "https://www.vilnius-events.lt/en/event/lt-auksaplauk-ir-me-kutis/",
+      "link": "Official event details",
+      "area": "Raganiukės Theatre",
+      "place": "Raganiukės Theatre",
+      "oldTown": false,
+      "startsOn": "2026-12-06",
+      "endsOn": "2026-12-06",
+      "startTime": "12:00",
+      "cost": "14,60 - 21,60 €",
+      "summary": "Theatre · For Families",
+      "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
+      "weather": [],
+      "seasons": [
+        "winter"
+      ]
+    },
+    {
+      "id": "vilnius-events-lt-ippon-cup-2026-world-karate-cup-for-clubs",
+      "category": "event",
+      "title": "IPPON CUP 2026 WORLD KARATE CUP FOR CLUBS",
+      "url": "https://www.vilnius-events.lt/en/event/lt-ippon-cup-2026-world-karate-cup-for-clubs/",
+      "link": "Official event details",
+      "area": "ARENA VILNIUS",
+      "place": "ARENA VILNIUS",
+      "oldTown": false,
+      "startsOn": "2026-12-06",
+      "endsOn": "2026-12-06",
+      "startTime": "10:00",
+      "cost": "13.50 €",
+      "summary": "Sport",
+      "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
+      "weather": [],
+      "seasons": [
+        "winter"
+      ]
+    },
+    {
+      "id": "vilnius-events-lt-pa-to-brunchas",
+      "category": "event",
+      "title": "Post Office Brunch",
+      "url": "https://www.vilnius-events.lt/en/event/lt-pa-to-brunchas/",
+      "link": "Official event details",
+      "area": "Scenos skonis | cafe",
+      "place": "Scenos skonis | cafe",
+      "oldTown": false,
+      "startsOn": "2026-12-06",
+      "endsOn": "2026-12-06",
+      "startTime": "11:00",
+      "cost": "Free",
+      "summary": "Free Admission · For Families",
+      "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
+      "weather": [],
+      "seasons": [
+        "winter"
+      ]
+    },
+    {
+      "id": "vilnius-events-lt-premjera-ponia-majer-pauk-tel-spektaklis-vaikams",
+      "category": "event",
+      "title": "Premiere! MRS MEYER, LITTLE BIRD || A Children’s Theatre Performance",
+      "url": "https://www.vilnius-events.lt/en/event/lt-premjera-ponia-majer-pauk-tel-spektaklis-vaikams/",
+      "link": "Official event details",
+      "area": "Vilnius Puppet Theatre “Lėlė”",
+      "place": "Vilnius Puppet Theatre “Lėlė”",
+      "oldTown": false,
+      "startsOn": "2026-12-06",
+      "endsOn": "2026-12-06",
+      "startTime": "14:00",
+      "cost": "14 €",
+      "summary": "Theatre · For Families",
+      "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
+      "weather": [],
+      "seasons": [
+        "winter"
+      ]
+    },
+    {
+      "id": "vilnius-events-star-of-bethlehem-hymn-of-the-sun",
+      "category": "event",
+      "title": "STAR OF BETHLEHEM. HYMN OF THE SUN",
+      "url": "https://www.vilnius-events.lt/en/event/star-of-bethlehem-hymn-of-the-sun/",
+      "link": "Official event details",
+      "area": "St. Casimir’s Church",
+      "place": "St. Casimir’s Church",
+      "oldTown": false,
+      "startsOn": "2026-12-06",
+      "endsOn": "2026-12-06",
+      "startTime": "13:15",
+      "cost": "Free",
+      "summary": "Concerts · Free Admission",
+      "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
+      "weather": [],
+      "seasons": [
+        "winter"
+      ]
+    },
+    {
+      "id": "vilnius-events-secrets-of-christmas",
+      "category": "event",
+      "title": "Secrets of Christmas",
+      "url": "https://www.vilnius-events.lt/en/event/secrets-of-christmas/",
+      "link": "Official event details",
+      "area": "Start Near Gediminas Monument",
+      "place": "Start Near Gediminas Monument",
+      "oldTown": false,
+      "startsOn": "2026-12-06",
+      "endsOn": "2026-12-06",
+      "startTime": "14:00",
+      "cost": "18.00 €",
+      "summary": "Christmas in Vilnius · Open Air",
+      "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
+      "weather": [],
+      "seasons": [
+        "winter"
+      ]
+    },
+    {
+      "id": "vilnius-events-specialty-coffee-tasting-in-a-19th-century-water-mill-7",
+      "category": "event",
+      "title": "Specialty Coffee Tasting in a 19th-Century Water Mill",
+      "url": "https://www.vilnius-events.lt/en/event/specialty-coffee-tasting-in-a-19th-century-water-mill-7/",
+      "link": "Official event details",
+      "area": "Namelis prie krioklio",
+      "place": "Namelis prie krioklio",
+      "oldTown": false,
+      "startsOn": "2026-12-06",
+      "endsOn": "2026-12-06",
+      "startTime": "11:00",
+      "cost": "35 €",
+      "summary": "Educations · Excursions",
+      "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
+      "weather": [],
+      "seasons": [
+        "winter"
+      ]
+    },
+    {
+      "id": "vilnius-events-lt-baubas-l-li-ir-objekt-spektaklis-vaikams",
+      "category": "event",
+      "title": "THE BOOGEYMAN | A Puppet and Object Theatre Performance for Children",
+      "url": "https://www.vilnius-events.lt/en/event/lt-baubas-l-li-ir-objekt-spektaklis-vaikams/",
+      "link": "Official event details",
+      "area": "Vilnius Puppet Theatre “Lėlė”",
+      "place": "Vilnius Puppet Theatre “Lėlė”",
+      "oldTown": false,
+      "startsOn": "2026-12-06",
+      "endsOn": "2026-12-06",
+      "startTime": "12:00",
+      "cost": "14 €",
+      "summary": "Theatre · For Families",
+      "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
+      "weather": [],
+      "seasons": [
+        "winter"
+      ]
+    },
+    {
+      "id": "vilnius-events-lt-trys-par-eliai",
+      "category": "event",
+      "title": "THE THREE LITTLE PIGS | A MUSICAL PUPPET THEATRE PREMIERE FOR THE LITTLEST VIEWERS",
+      "url": "https://www.vilnius-events.lt/en/event/lt-trys-par-eliai/",
+      "link": "Official event details",
+      "area": "Raganiukės Theatre",
+      "place": "Raganiukės Theatre",
+      "oldTown": false,
+      "startsOn": "2026-12-06",
+      "endsOn": "2026-12-06",
+      "startTime": "10:00",
+      "cost": "14,60 - 21,60 €",
+      "summary": "Theatre · For Families",
+      "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
+      "weather": [],
+      "seasons": [
+        "winter"
+      ]
+    },
+    {
       "id": "vilnius-events-lt-kal-dos-kal-jime-2026-gastro-mug",
       "category": "event",
       "title": "Christmas in Prison 2026: Christmas Gastro Fair",
@@ -834,7 +894,7 @@
       "place": "Lukiškės Prison",
       "oldTown": false,
       "startsOn": "2026-12-10",
-      "endsOn": "2026-12-13",
+      "endsOn": "2026-12-10",
       "startTime": null,
       "cost": "Free",
       "summary": "Festivals · Christmas in Vilnius",
@@ -874,7 +934,7 @@
       "place": "V. Kudirka square",
       "oldTown": false,
       "startsOn": "2026-12-16",
-      "endsOn": "2026-12-20",
+      "endsOn": "2026-12-16",
       "startTime": null,
       "cost": "Free",
       "summary": "Christmas in Vilnius · Free Admission",
