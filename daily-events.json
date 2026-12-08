@@ -1,89 +1,6 @@
 {
-  "updatedAt": "2026-12-07T11:44:38.390189+00:00",
+  "updatedAt": "2026-12-08T13:24:42.981815+00:00",
   "events": [
-    {
-      "id": "vilnius-events-swinging-christmas-vytautas-strai-ys-and-pavel-arakelian",
-      "category": "event",
-      "title": "SWINGING CHRISTMAS | Vytautas Straižys and Pavel Arakelian",
-      "url": "https://www.vilnius-events.lt/en/event/swinging-christmas-vytautas-strai-ys-and-pavel-arakelian/",
-      "link": "Official event details",
-      "area": "St. Catherine‘s Church",
-      "place": "St. Catherine‘s Church",
-      "oldTown": false,
-      "startsOn": "2026-12-07",
-      "endsOn": "2026-12-07",
-      "startTime": "18:30",
-      "cost": "25 €",
-      "summary": "Christmas in Vilnius · Concerts",
-      "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
-      "weather": [],
-      "seasons": [
-        "winter"
-      ]
-    },
-    {
-      "id": "vilnius-events-lt-tindirindis-2026-konkursin-programa-07tk-nevar-omi-rib",
-      "category": "event",
-      "title": "TINDIRINDIS 2026 INTERNATIONAL ANIMATION FILM FESTIVAL | COMPETITION PROGRAMME 07TK – “OFF LIMITS”",
-      "url": "https://www.vilnius-events.lt/en/event/lt-tindirindis-2026-konkursin-programa-07tk-nevar-omi-rib/",
-      "link": "Official event details",
-      "area": "Lithuanian Filmmakers Union",
-      "place": "Lithuanian Filmmakers Union",
-      "oldTown": false,
-      "startsOn": "2026-12-07",
-      "endsOn": "2026-12-07",
-      "startTime": "18:00",
-      "cost": "Free",
-      "summary": "Festivals · Free Admission",
-      "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
-      "weather": [],
-      "seasons": [
-        "winter"
-      ]
-    },
-    {
-      "id": "vilnius-events-christmas-in-vilnius-2",
-      "category": "event",
-      "title": "Christmas in Vilnius 2026",
-      "url": "https://www.vilnius-events.lt/en/event/christmas-in-vilnius-2/",
-      "link": "Official event details",
-      "area": "Various venues",
-      "place": null,
-      "oldTown": false,
-      "startsOn": "2026-11-28",
-      "endsOn": "2027-01-06",
-      "startTime": null,
-      "cost": "Free",
-      "summary": "Christmas in Vilnius · Festivals",
-      "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
-      "weather": [],
-      "seasons": [
-        "winter"
-      ]
-    },
-    {
-      "id": "vilnius-events-audiovisual-story-let-vilnius-recharge-you-at-the-vilnius-tourist-information-centre",
-      "category": "event",
-      "title": "Audiovisual Story “Let Vilnius Recharge You” at the Vilnius Tourist Information Centre",
-      "url": "https://www.vilnius-events.lt/en/event/audiovisual-story-let-vilnius-recharge-you-at-the-vilnius-tourist-information-centre/",
-      "link": "Official event details",
-      "area": "Vilnius Tourist Information Centre",
-      "place": "Vilnius Tourist Information Centre",
-      "oldTown": false,
-      "startsOn": "2026-09-27",
-      "endsOn": "2027-12-31",
-      "startTime": null,
-      "cost": "Free",
-      "summary": "Free Admission · For Families",
-      "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
-      "weather": [],
-      "seasons": [
-        "autumn",
-        "spring",
-        "summer",
-        "winter"
-      ]
-    },
     {
       "id": "vilnius-events-a-midsummer-night-s-dream-opera",
       "category": "event",
@@ -261,6 +178,49 @@
       "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
       "weather": [],
       "seasons": [
+        "winter"
+      ]
+    },
+    {
+      "id": "vilnius-events-christmas-in-vilnius-2",
+      "category": "event",
+      "title": "Christmas in Vilnius 2026",
+      "url": "https://www.vilnius-events.lt/en/event/christmas-in-vilnius-2/",
+      "link": "Official event details",
+      "area": "Various venues",
+      "place": null,
+      "oldTown": false,
+      "startsOn": "2026-11-28",
+      "endsOn": "2027-01-06",
+      "startTime": null,
+      "cost": "Free",
+      "summary": "Festivals · Christmas in Vilnius",
+      "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
+      "weather": [],
+      "seasons": [
+        "winter"
+      ]
+    },
+    {
+      "id": "vilnius-events-audiovisual-story-let-vilnius-recharge-you-at-the-vilnius-tourist-information-centre",
+      "category": "event",
+      "title": "Audiovisual Story “Let Vilnius Recharge You” at the Vilnius Tourist Information Centre",
+      "url": "https://www.vilnius-events.lt/en/event/audiovisual-story-let-vilnius-recharge-you-at-the-vilnius-tourist-information-centre/",
+      "link": "Official event details",
+      "area": "Vilnius Tourist Information Centre",
+      "place": "Vilnius Tourist Information Centre",
+      "oldTown": false,
+      "startsOn": "2026-09-27",
+      "endsOn": "2027-12-31",
+      "startTime": null,
+      "cost": "Free",
+      "summary": "Free Admission · For Families",
+      "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
+      "weather": [],
+      "seasons": [
+        "autumn",
+        "spring",
+        "summer",
         "winter"
       ]
     },
@@ -877,7 +837,7 @@
       "endsOn": "2026-12-11",
       "startTime": "16:00",
       "cost": "Free",
-      "summary": "Educations · Christmas in Vilnius",
+      "summary": "Christmas in Vilnius · Educations",
       "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
       "weather": [],
       "seasons": [
@@ -1018,6 +978,26 @@
       "startTime": "12:00",
       "cost": "15,60 - 21,20 €",
       "summary": "Christmas in Vilnius · Theatre",
+      "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
+      "weather": [],
+      "seasons": [
+        "winter"
+      ]
+    },
+    {
+      "id": "vilnius-events-international-holiday-fair",
+      "category": "event",
+      "title": "International Holiday Fair",
+      "url": "https://www.vilnius-events.lt/en/event/international-holiday-fair/",
+      "link": "Official event details",
+      "area": "Restaurant “Pirmas Blynas”",
+      "place": "Restaurant “Pirmas Blynas”",
+      "oldTown": false,
+      "startsOn": "2026-12-12",
+      "endsOn": "2026-12-12",
+      "startTime": "12:00",
+      "cost": "Free",
+      "summary": "Christmas in Vilnius · Free Admission",
       "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
       "weather": [],
       "seasons": [
