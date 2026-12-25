@@ -1,20 +1,60 @@
 {
-  "updatedAt": "2026-12-24T08:58:53.886282+00:00",
+  "updatedAt": "2026-12-25T09:10:40.675821+00:00",
   "events": [
     {
-      "id": "vilnius-events-december-24-26-christmas",
+      "id": "vilnius-events-lt-domino-teatro-premjera-bernvakaris",
       "category": "event",
-      "title": "Christmas Holiday",
-      "url": "https://www.vilnius-events.lt/en/event/december-24-26-christmas/",
+      "title": "Domino Theatre Premiere: “The Bachelor Party”",
+      "url": "https://www.vilnius-events.lt/en/event/lt-domino-teatro-premjera-bernvakaris/",
       "link": "Official event details",
-      "area": "Various venues",
-      "place": null,
+      "area": "”Domino” Theatre",
+      "place": "”Domino” Theatre",
       "oldTown": false,
-      "startsOn": "2026-12-24",
-      "endsOn": "2026-12-24",
-      "startTime": null,
-      "cost": "Check listing",
-      "summary": "Christmas in Vilnius · Free Admission",
+      "startsOn": "2026-12-25",
+      "endsOn": "2026-12-25",
+      "startTime": "18:00",
+      "cost": "36.60 €",
+      "summary": "Theatre",
+      "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
+      "weather": [],
+      "seasons": [
+        "winter"
+      ]
+    },
+    {
+      "id": "vilnius-events-star-of-bethlehem-music-at-six-in-the-evening",
+      "category": "event",
+      "title": "STAR OF BETHLEHEM. MUSIC AT SIX IN THE EVENING",
+      "url": "https://www.vilnius-events.lt/en/event/star-of-bethlehem-music-at-six-in-the-evening/",
+      "link": "Official event details",
+      "area": "St. Casimir’s Church",
+      "place": "St. Casimir’s Church",
+      "oldTown": false,
+      "startsOn": "2026-12-25",
+      "endsOn": "2026-12-25",
+      "startTime": "18:00",
+      "cost": "Free",
+      "summary": "Christmas in Vilnius · Concerts",
+      "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
+      "weather": [],
+      "seasons": [
+        "winter"
+      ]
+    },
+    {
+      "id": "vilnius-events-tyli-naktis-matisa-allyouwantisem-x-fowens-is-collective-justy-tumosa",
+      "category": "event",
+      "title": "TYLI NAKTIS: MATISA, allyouwantisem x fowens, IS:Collective, Justy, Tumosa",
+      "url": "https://www.vilnius-events.lt/en/event/tyli-naktis-matisa-allyouwantisem-x-fowens-is-collective-justy-tumosa/",
+      "link": "Official event details",
+      "area": "(LT) Gallery 1986",
+      "place": "(LT) Gallery 1986",
+      "oldTown": false,
+      "startsOn": "2026-12-25",
+      "endsOn": "2026-12-25",
+      "startTime": "23:00",
+      "cost": "19 €",
+      "summary": "Christmas in Vilnius · Night Activities",
       "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
       "weather": [],
       "seasons": [
@@ -81,66 +121,6 @@
         "autumn",
         "spring",
         "summer",
-        "winter"
-      ]
-    },
-    {
-      "id": "vilnius-events-lt-domino-teatro-premjera-bernvakaris",
-      "category": "event",
-      "title": "Domino Theatre Premiere: “The Bachelor Party”",
-      "url": "https://www.vilnius-events.lt/en/event/lt-domino-teatro-premjera-bernvakaris/",
-      "link": "Official event details",
-      "area": "”Domino” Theatre",
-      "place": "”Domino” Theatre",
-      "oldTown": false,
-      "startsOn": "2026-12-25",
-      "endsOn": "2026-12-25",
-      "startTime": "18:00",
-      "cost": "36.60 €",
-      "summary": "Theatre",
-      "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
-      "weather": [],
-      "seasons": [
-        "winter"
-      ]
-    },
-    {
-      "id": "vilnius-events-star-of-bethlehem-music-at-six-in-the-evening",
-      "category": "event",
-      "title": "STAR OF BETHLEHEM. MUSIC AT SIX IN THE EVENING",
-      "url": "https://www.vilnius-events.lt/en/event/star-of-bethlehem-music-at-six-in-the-evening/",
-      "link": "Official event details",
-      "area": "St. Casimir’s Church",
-      "place": "St. Casimir’s Church",
-      "oldTown": false,
-      "startsOn": "2026-12-25",
-      "endsOn": "2026-12-25",
-      "startTime": "18:00",
-      "cost": "Free",
-      "summary": "Christmas in Vilnius · Concerts",
-      "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
-      "weather": [],
-      "seasons": [
-        "winter"
-      ]
-    },
-    {
-      "id": "vilnius-events-tyli-naktis-matisa-allyouwantisem-x-fowens-is-collective-justy-tumosa",
-      "category": "event",
-      "title": "TYLI NAKTIS: MATISA, allyouwantisem x fowens, IS:Collective, Justy, Tumosa",
-      "url": "https://www.vilnius-events.lt/en/event/tyli-naktis-matisa-allyouwantisem-x-fowens-is-collective-justy-tumosa/",
-      "link": "Official event details",
-      "area": "(LT) Gallery 1986",
-      "place": "(LT) Gallery 1986",
-      "oldTown": false,
-      "startsOn": "2026-12-25",
-      "endsOn": "2026-12-25",
-      "startTime": "23:00",
-      "cost": "19 €",
-      "summary": "Christmas in Vilnius · Night Activities",
-      "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
-      "weather": [],
-      "seasons": [
         "winter"
       ]
     },
