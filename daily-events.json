@@ -1,309 +1,6 @@
 {
-  "updatedAt": "2026-12-26T08:46:43.146239+00:00",
+  "updatedAt": "2026-12-27T08:58:19.627339+00:00",
   "events": [
-    {
-      "id": "vilnius-events-lt-kal-dinis-v-ri-karnavalas",
-      "category": "event",
-      "title": "Christmas ANIMAL CARNIVAL",
-      "url": "https://www.vilnius-events.lt/en/event/lt-kal-dinis-v-ri-karnavalas/",
-      "link": "Official event details",
-      "area": "Cultural space “Dūmų fabrikas”",
-      "place": "Cultural space “Dūmų fabrikas”",
-      "oldTown": false,
-      "startsOn": "2026-12-26",
-      "endsOn": "2026-12-26",
-      "startTime": "14:00",
-      "cost": "20 €",
-      "summary": "Christmas in Vilnius · Concerts",
-      "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
-      "weather": [],
-      "seasons": [
-        "winter"
-      ]
-    },
-    {
-      "id": "vilnius-events-lt-kal-dinis-v-ri-karnavalas-12-00-val",
-      "category": "event",
-      "title": "Christmas ANIMAL CARNIVAL | 12:00 PM",
-      "url": "https://www.vilnius-events.lt/en/event/lt-kal-dinis-v-ri-karnavalas-12-00-val/",
-      "link": "Official event details",
-      "area": "Cultural space “Dūmų fabrikas”",
-      "place": "Cultural space “Dūmų fabrikas”",
-      "oldTown": false,
-      "startsOn": "2026-12-26",
-      "endsOn": "2026-12-26",
-      "startTime": "12:00",
-      "cost": "20 €",
-      "summary": "Christmas in Vilnius · Concerts",
-      "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
-      "weather": [],
-      "seasons": [
-        "winter"
-      ]
-    },
-    {
-      "id": "vilnius-events-den-rivers-christmas-concert",
-      "category": "event",
-      "title": "DEN RIVERS | Christmas Concert",
-      "url": "https://www.vilnius-events.lt/en/event/den-rivers-christmas-concert/",
-      "link": "Official event details",
-      "area": "Muzikos stotis | Live music venue",
-      "place": "Muzikos stotis | Live music venue",
-      "oldTown": false,
-      "startsOn": "2026-12-26",
-      "endsOn": "2026-12-26",
-      "startTime": "19:30",
-      "cost": "27 €",
-      "summary": "Christmas in Vilnius · Concerts",
-      "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
-      "weather": [],
-      "seasons": [
-        "winter"
-      ]
-    },
-    {
-      "id": "vilnius-events-deo-gracias-christmas-concert-by-jauna-muzika-choir",
-      "category": "event",
-      "title": "DEO GRACIAS | Christmas Concert by JAUNA MUZIKA Choir",
-      "url": "https://www.vilnius-events.lt/en/event/deo-gracias-christmas-concert-by-jauna-muzika-choir/",
-      "link": "Official event details",
-      "area": "St. Catherine‘s Church",
-      "place": "St. Catherine‘s Church",
-      "oldTown": false,
-      "startsOn": "2026-12-26",
-      "endsOn": "2026-12-26",
-      "startTime": "16:00",
-      "cost": "19.70 €",
-      "summary": "Christmas in Vilnius · Concerts",
-      "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
-      "weather": [],
-      "seasons": [
-        "winter"
-      ]
-    },
-    {
-      "id": "vilnius-events-festive-concert-echoes-of-paris-jazz",
-      "category": "event",
-      "title": "FESTIVE CONCERT | Echoes of Paris Jazz",
-      "url": "https://www.vilnius-events.lt/en/event/festive-concert-echoes-of-paris-jazz/",
-      "link": "Official event details",
-      "area": "Music Magic Club",
-      "place": "Music Magic Club",
-      "oldTown": false,
-      "startsOn": "2026-12-26",
-      "endsOn": "2026-12-26",
-      "startTime": "17:00",
-      "cost": "40 €",
-      "summary": "Christmas in Vilnius · Concerts",
-      "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
-      "weather": [],
-      "seasons": [
-        "winter"
-      ]
-    },
-    {
-      "id": "vilnius-events-la-vie-en-rose-edita-suchockyt-vocals-daumantas-slipkus-piano",
-      "category": "event",
-      "title": "LA VIE EN ROSE / Edita Suchockytė (Vocals), Daumantas Slipkus (Piano)",
-      "url": "https://www.vilnius-events.lt/en/event/la-vie-en-rose-edita-suchockyt-vocals-daumantas-slipkus-piano/",
-      "link": "Official event details",
-      "area": "Lithuanian Academy of Music and Theatre",
-      "place": "Lithuanian Academy of Music and Theatre",
-      "oldTown": false,
-      "startsOn": "2026-12-26",
-      "endsOn": "2026-12-26",
-      "startTime": "17:30",
-      "cost": "35-50 €",
-      "summary": "Concerts",
-      "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
-      "weather": [],
-      "seasons": [
-        "winter"
-      ]
-    },
-    {
-      "id": "vilnius-events-lt-raudonkepur-ir-vilkas-su-seneliu",
-      "category": "event",
-      "title": "LITTLE RED RIDING HOOD AND THE WOLF | AN INTERACTIVE THEATRE GAME WITH SANTA CLAUS",
-      "url": "https://www.vilnius-events.lt/en/event/lt-raudonkepur-ir-vilkas-su-seneliu/",
-      "link": "Official event details",
-      "area": "Raganiukės Theatre",
-      "place": "Raganiukės Theatre",
-      "oldTown": false,
-      "startsOn": "2026-12-26",
-      "endsOn": "2026-12-26",
-      "startTime": "12:00",
-      "cost": "11,80 -28,60 €",
-      "summary": "Christmas in Vilnius · Theatre",
-      "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
-      "weather": [],
-      "seasons": [
-        "winter"
-      ]
-    },
-    {
-      "id": "vilnius-events-romantic-sax-a-christmas-postcard-juozas-kuraitis-saxophone-daumantas-slipkus-piano",
-      "category": "event",
-      "title": "ROMANTIC SAX “A Christmas Postcard” / JUOZAS KURAITIS (SAXOPHONE), DAUMANTAS SLIPKUS (PIANO)",
-      "url": "https://www.vilnius-events.lt/en/event/romantic-sax-a-christmas-postcard-juozas-kuraitis-saxophone-daumantas-slipkus-piano/",
-      "link": "Official event details",
-      "area": "Lithuanian Academy of Music and Theatre",
-      "place": "Lithuanian Academy of Music and Theatre",
-      "oldTown": false,
-      "startsOn": "2026-12-26",
-      "endsOn": "2026-12-26",
-      "startTime": "15:00",
-      "cost": "35 €",
-      "summary": "Christmas in Vilnius · Concerts",
-      "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
-      "weather": [],
-      "seasons": [
-        "winter"
-      ]
-    },
-    {
-      "id": "vilnius-events-lt-kambariokai-kal-dos",
-      "category": "event",
-      "title": "ROOMMATES: CHRISTMAS | ALL THE ROOMMATES ARE COMING HOME FOR CHRISTMAS!",
-      "url": "https://www.vilnius-events.lt/en/event/lt-kambariokai-kal-dos/",
-      "link": "Official event details",
-      "area": "Arts Factory “Loftas” (Loft)",
-      "place": "Arts Factory “Loftas” (Loft)",
-      "oldTown": false,
-      "startsOn": "2026-12-26",
-      "endsOn": "2026-12-26",
-      "startTime": "20:00",
-      "cost": "23 €",
-      "summary": "Night Activities",
-      "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
-      "weather": [],
-      "seasons": [
-        "winter"
-      ]
-    },
-    {
-      "id": "vilnius-events-saul-s-klio-as-kasdienyb-s-stebuklai",
-      "category": "event",
-      "title": "Saulės Kliošas: kasdienybės stebuklai",
-      "url": "https://www.vilnius-events.lt/en/event/saul-s-klio-as-kasdienyb-s-stebuklai/",
-      "link": "Official event details",
-      "area": "Jazz Cellar 11",
-      "place": "Jazz Cellar 11",
-      "oldTown": false,
-      "startsOn": "2026-12-26",
-      "endsOn": "2026-12-26",
-      "startTime": "16:00",
-      "cost": "49 €",
-      "summary": "Christmas in Vilnius · Concerts",
-      "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
-      "weather": [],
-      "seasons": [
-        "winter"
-      ]
-    },
-    {
-      "id": "vilnius-events-lt-vie-paties-gimimas-dainius-sverdiolas-vargonai",
-      "category": "event",
-      "title": "THE NATIVITY OF THE LORD | Dainius Sverdiolas (Organ)",
-      "url": "https://www.vilnius-events.lt/en/event/lt-vie-paties-gimimas-dainius-sverdiolas-vargonai/",
-      "link": "Official event details",
-      "area": "Concert Hall “Organum”",
-      "place": "Concert Hall “Organum”",
-      "oldTown": false,
-      "startsOn": "2026-12-26",
-      "endsOn": "2026-12-26",
-      "startTime": "18:00",
-      "cost": "Free",
-      "summary": "Christmas in Vilnius · Concerts",
-      "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
-      "weather": [],
-      "seasons": [
-        "winter"
-      ]
-    },
-    {
-      "id": "vilnius-events-vox-organi-cathedralis-advent-christmas-music-2026-tomas-baku-ionis-diana-encien-jurgita-kazakevi-i-t",
-      "category": "event",
-      "title": "Vox Organi Cathedralis. Advent & Christmas music 2026. TOMAS BAKUČIONIS, DIANA ENCIENĖ, JURGITA KAZAKEVIČIŪTĖ",
-      "url": "https://www.vilnius-events.lt/en/event/vox-organi-cathedralis-advent-christmas-music-2026-tomas-baku-ionis-diana-encien-jurgita-kazakevi-i-t/",
-      "link": "Official event details",
-      "area": "Cathedral",
-      "place": "Cathedral",
-      "oldTown": false,
-      "startsOn": "2026-12-26",
-      "endsOn": "2026-12-26",
-      "startTime": "16:00",
-      "cost": "Free",
-      "summary": "Festivals · Christmas in Vilnius",
-      "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
-      "weather": [],
-      "seasons": [
-        "winter"
-      ]
-    },
-    {
-      "id": "vilnius-events-slowest-christmas-marathon",
-      "category": "event",
-      "title": "Slowest Christmas Marathon",
-      "url": "https://www.vilnius-events.lt/en/event/slowest-christmas-marathon/",
-      "link": "Official event details",
-      "area": "Various venues",
-      "place": null,
-      "oldTown": false,
-      "startsOn": "2026-12-12",
-      "endsOn": "2027-01-03",
-      "startTime": null,
-      "cost": "Free",
-      "summary": "Festivals · Christmas in Vilnius",
-      "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
-      "weather": [],
-      "seasons": [
-        "winter"
-      ]
-    },
-    {
-      "id": "vilnius-events-christmas-in-vilnius-2",
-      "category": "event",
-      "title": "Christmas in Vilnius 2026",
-      "url": "https://www.vilnius-events.lt/en/event/christmas-in-vilnius-2/",
-      "link": "Official event details",
-      "area": "Various venues",
-      "place": null,
-      "oldTown": false,
-      "startsOn": "2026-11-28",
-      "endsOn": "2027-01-06",
-      "startTime": null,
-      "cost": "Free",
-      "summary": "Festivals · Christmas in Vilnius",
-      "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
-      "weather": [],
-      "seasons": [
-        "winter"
-      ]
-    },
-    {
-      "id": "vilnius-events-immersive-stories-of-food-nature-and-traditions-in-vilnius",
-      "category": "event",
-      "title": "Immersive Stories of Food, Nature and Traditions in Vilnius",
-      "url": "https://www.vilnius-events.lt/en/event/immersive-stories-of-food-nature-and-traditions-in-vilnius/",
-      "link": "Official event details",
-      "area": "Vilnius Tourist Information Centre",
-      "place": "Vilnius Tourist Information Centre",
-      "oldTown": false,
-      "startsOn": "2026-12-21",
-      "endsOn": "2027-12-31",
-      "startTime": null,
-      "cost": "Free",
-      "summary": "Free Admission · For Families",
-      "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
-      "weather": [],
-      "seasons": [
-        "autumn",
-        "spring",
-        "summer",
-        "winter"
-      ]
-    },
     {
       "id": "vilnius-events-lt-balad-kal-doms",
       "category": "event",
@@ -621,6 +318,69 @@
       "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
       "weather": [],
       "seasons": [
+        "winter"
+      ]
+    },
+    {
+      "id": "vilnius-events-slowest-christmas-marathon",
+      "category": "event",
+      "title": "Slowest Christmas Marathon",
+      "url": "https://www.vilnius-events.lt/en/event/slowest-christmas-marathon/",
+      "link": "Official event details",
+      "area": "Various venues",
+      "place": null,
+      "oldTown": false,
+      "startsOn": "2026-12-12",
+      "endsOn": "2027-01-03",
+      "startTime": null,
+      "cost": "Free",
+      "summary": "Festivals · Christmas in Vilnius",
+      "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
+      "weather": [],
+      "seasons": [
+        "winter"
+      ]
+    },
+    {
+      "id": "vilnius-events-christmas-in-vilnius-2",
+      "category": "event",
+      "title": "Christmas in Vilnius 2026",
+      "url": "https://www.vilnius-events.lt/en/event/christmas-in-vilnius-2/",
+      "link": "Official event details",
+      "area": "Various venues",
+      "place": null,
+      "oldTown": false,
+      "startsOn": "2026-11-28",
+      "endsOn": "2027-01-06",
+      "startTime": null,
+      "cost": "Free",
+      "summary": "Festivals · Christmas in Vilnius",
+      "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
+      "weather": [],
+      "seasons": [
+        "winter"
+      ]
+    },
+    {
+      "id": "vilnius-events-immersive-stories-of-food-nature-and-traditions-in-vilnius",
+      "category": "event",
+      "title": "Immersive Stories of Food, Nature and Traditions in Vilnius",
+      "url": "https://www.vilnius-events.lt/en/event/immersive-stories-of-food-nature-and-traditions-in-vilnius/",
+      "link": "Official event details",
+      "area": "Vilnius Tourist Information Centre",
+      "place": "Vilnius Tourist Information Centre",
+      "oldTown": false,
+      "startsOn": "2026-12-21",
+      "endsOn": "2027-12-31",
+      "startTime": null,
+      "cost": "Free",
+      "summary": "Free Admission · For Families",
+      "plan": "Check the Vilnius Events listing for the venue, event time and ticket details.",
+      "weather": [],
+      "seasons": [
+        "autumn",
+        "spring",
+        "summer",
         "winter"
       ]
     },
